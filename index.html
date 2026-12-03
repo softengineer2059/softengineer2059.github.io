@@ -45,6 +45,10 @@
                     <span class="menu-icon">🚰</span>
                     <span class="menu-label">Управление жилищно-коммунального хозяйства</span>
                 </button>
+                <button class="menu-card" data-route="games">
+                    <span class="menu-icon">🎮</span>
+                    <span class="menu-label">Мини-игры</span>
+                </button>
             </div>
         </main>
 
@@ -149,6 +153,41 @@
                 </a>
             </div>
         </main>
+
+        <!-- Раздел: Мини-игры -->
+        <main id="gamesPage" class="page">
+            <div class="games-intro">
+                <p>Логические игры об Ахтынском районе</p>
+            </div>
+
+            <div class="cards" id="gamesList">
+                <button class="card game-card" data-game="villages">
+                    <span>🏘</span>
+                    <div>
+                        <strong>Найди пару: сёла района</strong>
+                        <small>Игра на память — сопоставь село и его расположение</small>
+                    </div>
+                </button>
+                <button class="card game-card" data-game="sudoku">
+                    <span>🔢</span>
+                    <div>
+                        <strong>Судоку</strong>
+                        <small>Логическая головоломка 9×9</small>
+                    </div>
+                </button>
+                <button class="card game-card" data-game="symbols">
+                    <span>🕯</span>
+                    <div>
+                        <strong>Собери плитки по порядку (1–8)</strong>
+                        <small>Логическая головоломка</small>
+                    </div>
+                </button>
+            </div>
+
+            <!-- Контейнер для конкретной игры -->
+            <div id="gameContainer" class="game-container" style="display:none;"></div>
+        </main>
+
     </div>
 
     <!-- Модальное окно / карточка детали -->
