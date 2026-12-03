@@ -325,7 +325,7 @@ html, body {
     gap: 10px;
 }
 .match-card {
-    aspect-ratio: 13 / 3;
+    aspect-ratio: 1 / 1;
     background: var(--card);
     border: 1px solid var(--border);
     border-radius: 12px;
@@ -384,7 +384,7 @@ html, body {
     display: grid;
     grid-template-columns: repeat(9, 1fr);
     gap: 0;
-    aspect-ratio: 3 / 1;
+    aspect-ratio: 1 / 1;
     max-width: 100%;
     border: 2px solid var(--text);
     border-radius: 6px;
